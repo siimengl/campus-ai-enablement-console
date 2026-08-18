@@ -1,36 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Campus AI Enablement Console
 
-## Getting Started
+From department need to governed, measurable pilot. This portfolio prototype shows how an AI Enablement & Solutions Specialist turns an ambiguous higher-education use case into a practical, tested, and supportable AI pilot.
 
-First, run the development server:
+**Live Demo:** https://nyit-ai-enablement-demo.vercel.app/
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+**Case Study:** https://ivory-spinach-cb4.notion.site/Campus-AI-Enablement-Console-3c0c3b7e3da080429112f6d4329ce54c
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Overview
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The console presents a focused decision journey for campus AI enablement: **ASSESS → DESIGN → TEST → SCALE**. It prioritizes candidate use cases, defines a human–AI operating model, embeds governance at decision points, exposes test failures and improvements, and ends with an evidence-based scale recommendation and operational handoff.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Key capabilities demonstrated
 
-## Learn More
+- Use-case assessment across value, feasibility, sensitivity, and readiness
+- Human–AI workflow design with explicit ownership, review, and escalation controls
+- Governance routing for proceed, controlled proceed, and hold decisions
+- Failure analysis, remediation, and synthetic retesting
+- Pilot measurement, scale recommendations, and support ownership
 
-To learn more about Next.js, take a look at the following resources:
+## Tech stack
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Next.js, React, TypeScript, Tailwind CSS, and local synthetic data.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Disclaimer
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This is an independent portfolio project. All campus cases, names, metrics, and test results are synthetic. It uses no real student data, has no access to NYIT systems, and does not represent institutional approval or endorsement.
